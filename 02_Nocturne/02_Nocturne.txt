@@ -1,0 +1,3 @@
+Invisible Force 02/05 | Two wisps in the dark
+
+I slowed the shot down and reduced the smoke to two folding sheets of points. Python and NumPy generate the shapes inside a Houdini Digital Asset. An external image pass turns overlapping points into bright threads. The gaps between the wisps give the eye a path to follow. The attached source ZIP includes the editable scene, the Nocturne asset and its Python code.

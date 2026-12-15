@@ -12,8 +12,19 @@ VEX places each point according to its age. Three views make the upward motion e
 
 Open **Intake.hip** and select `/obj/STEAM/Suction` to adjust travel time and turbulence.
 
+## 02 · Nocturne
+
+![Two wisps against a dark background](02_Nocturne/preview.jpg)
+
+Two folding sheets of points leave more room between the wisps. Python and NumPy generate their shapes inside a Houdini Digital Asset. The projection pass draws fine threads where the points overlap.
+
+[Watch MP4](02_Nocturne/02_Nocturne.mp4) · [Download source ZIP](02_Nocturne/02_Nocturne_Source.zip) · [Browse code](02_Nocturne/source) · [Nocturne HDA](02_Nocturne/hda/Nocturne.hda)
+
+Open **Nocturne.hip** and select `/obj/SMOKE/Nocturne` to adjust the second wisp and loop length. The scene embeds the asset. To rerun the export, set the hython executable path in `02_Nocturne/source/export.py` to match your installation.
+
 ## Setup
 
 Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. The videos use an external projection pass. Rebuild in a fresh copy to protect scene edits.
 
 The student directed visual development. Codex assisted with implementation and testing.
+
