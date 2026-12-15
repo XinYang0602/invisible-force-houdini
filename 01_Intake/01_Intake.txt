@@ -1,0 +1,3 @@
+Invisible Force 01/05 | Can you see the pull?
+
+I started with a simple question. Could a viewer see the pull of a range hood without arrows? In this first test, VEX calculates each point’s position from its age. The three views make the upward motion clear, but the thick plume hides individual strands. I directed the visual development and used Codex to help implement and test the Houdini tools and renders. The editable scene includes the VEX point animation and the model. The source ZIP also contains the projection code.
