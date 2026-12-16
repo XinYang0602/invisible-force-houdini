@@ -1,0 +1,12 @@
+// Pre-fill the column. Each thread is a sheet in material coordinates.
+for(int i=0;i<2;i++){
+ for(int j=0;j<640;j++){
+  for(int k=0;k<48;k++){
+   float w=(k+0.5)/24.-1.;
+   float h=(j+rand(k+i*48))/640.;
+   int pt=addpoint(0,set(w,h,i));
+   setpointattrib(0,"life",pt,100000.);
+   setpointattrib(0,"v",pt,{0,0,0});
+  }
+ }
+}

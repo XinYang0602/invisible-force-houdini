@@ -22,9 +22,18 @@ Two folding sheets of points leave more room between the wisps. Python and NumPy
 
 Open **Nocturne.hip** and select `/obj/SMOKE/Nocturne` to adjust the second wisp and loop length. The scene embeds the asset. To rerun the export, set the hython executable path in `02_Nocturne/source/export.py` to match your installation.
 
+## 03 · From points to volume
+
+![Two smoke strands converge under the hood in a Karma render](03_POP_Volume/preview.jpg)
+
+A POP Solver moves 61,440 particles. VEX folds the particle sheet into shape, then Houdini converts the particle density into a fog VDB. Karma renders the smoke and hood under the same lights.
+
+[Watch MP4](03_POP_Volume/03_POP_Volume.mp4) · [Download source ZIP](03_POP_Volume/03_POP_Volume_Source.zip) · [Browse code](03_POP_Volume/source) · [Native Intake HDA](03_POP_Volume/hda/NativeIntake.hda)
+
+Open **Native.hip** and select `/obj/SMOKE/Silk` to edit the smoke. Use `/out/Review` to render the review sequence.
+
 ## Setup
 
-Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. The videos use an external projection pass. Rebuild in a fresh copy to protect scene edits.
+Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stage 03 uses Karma. Rebuild in a fresh copy to protect scene edits.
 
 The student directed visual development. Codex assisted with implementation and testing.
-

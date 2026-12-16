@@ -1,0 +1,8 @@
+// POP integrates travel and transverse eddies in ribbon space.
+float s=chf("../../speed");
+@P.y=frac(@P.y);
+float a=6.2831853*@P.y;
+float w=@P.x;
+float eddy=sin(2*a+3*w+@Time*.41);
+v@v=set(-.027*eddy*(1-w*w),s*(.95+.05*cos(a))+.002*sin(w*3+a),0);
+

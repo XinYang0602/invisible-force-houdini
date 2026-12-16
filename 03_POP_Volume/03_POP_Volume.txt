@@ -1,0 +1,3 @@
+Invisible Force 03/05 | From points to volume
+
+I wanted the same lights to illuminate the hood and the smoke. A POP Solver now moves 61,440 particles in local sheet coordinates. VEX folds them into the scene, and Houdini rasterizes their density into a fog VDB. Karma renders the volume and product together. The source ZIP includes the Houdini scene and the first POP-to-VDB asset.
