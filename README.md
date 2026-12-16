@@ -32,8 +32,18 @@ A POP Solver moves 61,440 particles. VEX folds the particle sheet into shape, th
 
 Open **Native.hip** and select `/obj/SMOKE/Silk` to edit the smoke. Use `/out/Review` to render the review sequence.
 
+## 04 · Silk FX — A six-shot product film
+
+![A narrow ribbon of smoke rises toward the illuminated intake](04_Silk_FX/preview.jpg)
+
+The 24-second film follows one main strand from a close-up to a wider view of the hood and back to the intake. Two faint wisps, eight fine filaments and a diffuse layer add depth while keeping the center clear.
+
+[Watch MP4](04_Silk_FX/04_Silk_FX.mp4) · [Download source ZIP](04_Silk_FX/04_Silk_FX_Source.zip) · [Browse code](04_Silk_FX/source) · [Silk FX 2.0 HDA](04_Silk_FX/hda/SilkFX2.hda)
+
+Open **SilkFX2.hip**, select `/obj/SMOKE/Silk` and look through the `FILM` camera. Jump to frame 343 for the main composition.
+
 ## Setup
 
-Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stage 03 uses Karma. Rebuild in a fresh copy to protect scene edits.
+Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stages 03 and 04 use Karma. Rebuild in a fresh copy to protect scene edits.
 
 The student directed visual development. Codex assisted with implementation and testing.
