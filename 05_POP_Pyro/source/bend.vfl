@@ -1,0 +1,4 @@
+// Sample the solved air motion, in scene units per second.
+vector flow=volumesamplev(1,"vel",@P);
+float envelope=smooth(.13,.64,@P.y)*(1.-smooth(2.14,2.79,@P.y));
+@P+=flow*chf("../couple")*chf("../mix")*envelope;

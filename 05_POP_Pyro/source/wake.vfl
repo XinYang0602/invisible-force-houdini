@@ -1,0 +1,5 @@
+// Restrict the very dilute tail at the intake and clear it at the end.
+float upper=1.-smooth(2.48,2.805,@P.y);
+float bottom=smooth(.10,.48,@P.y);
+float fade=1.-chf("../story")*smooth(20.35,22.87,@Time);
+f@density=max(0.,f@density-.003)*upper*bottom*fade;

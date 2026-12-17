@@ -1,0 +1,3 @@
+Invisible Force 05/05 | A softer edge with Pyro
+
+The POP particles now feed density, temperature and velocity into Sparse Pyro. I wanted small curls along the edges while keeping the main strand clear. The first pass filled the gaps, so I reduced the wake density and the influence of the simulated velocity. The final eight seconds compare both versions under the same lighting. I directed the visual development and used Codex to help implement and test the Houdini tools and renders. The source ZIP includes the editable scene and hybrid asset. Set Pyro mix to zero to isolate the original POP branch.

@@ -1,0 +1,9 @@
+// POP integrates travel, lateral shear and acceleration toward the slot.
+float s=chf("../../speed");
+@P.y=frac(@P.y);
+float a=6.2831853*@P.y;
+float w=@P.x;
+float eddy=sin(2*a+3*w+@Time*.41+@P.z*1.8);
+float gate=lerp(1.,smooth(7.,13.,@Time),chf("../../story"));
+float pull=chf("../../focus")*gate*smooth(.54,1.,@P.y);
+v@v=set(-.031*eddy*(1-w*w),s*(.98+.05*cos(a)+.58*pull)+.002*sin(w*3+a),0);

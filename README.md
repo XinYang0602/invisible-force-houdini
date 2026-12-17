@@ -42,8 +42,20 @@ The 24-second film follows one main strand from a close-up to a wider view of th
 
 Open **SilkFX2.hip**, select `/obj/SMOKE/Silk` and look through the `FILM` camera. Jump to frame 343 for the main composition.
 
+## 05 · Silk Hybrid — A softer edge with Sparse Pyro
+
+![A single ribbon of smoke with soft curls at the edges](05_POP_Pyro/preview.jpg)
+
+POP particles supply density, temperature and velocity to Sparse Pyro. The solved velocity field bends the strands, while a faint wake softens their edges. The 24-second film ends with an additional eight seconds comparing both versions under the same lighting.
+
+[Watch MP4](05_POP_Pyro/05_POP_Pyro.mp4) · [Download original source ZIP](05_POP_Pyro/05_POP_Pyro_Source.zip) · [Browse code](05_POP_Pyro/source) · [Silk Hybrid HDA](05_POP_Pyro/hda/SilkHybrid.hda) · [Panel guide](05_POP_Pyro/guide)
+
+![POP on the left and POP with Sparse Pyro on the right](05_POP_Pyro/comparison.jpg)
+
+For the six-tab interface, download [SilkHybrid_Panels.hip](05_POP_Pyro/SilkHybrid_Panels.hip) separately and open `/obj/SMOKE/Silk`. Set **Pyro mix** to **0** for POP alone or **0.76** for the hybrid. Use **Motion → Reset POP + Pyro** after edits and play from frame 1.
+
 ## Setup
 
-Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stages 03 and 04 use Karma. Rebuild in a fresh copy to protect scene edits.
+Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stages 03 through 05 use Karma. Rebuild in a fresh copy to protect scene edits.
 
 The student directed visual development. Codex assisted with implementation and testing.
