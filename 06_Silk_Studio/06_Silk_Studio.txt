@@ -1,0 +1,3 @@
+Invisible Force 06 | Directing multiple smoke streams
+
+I wanted to keep a dark gap between the streams until they reached the hood. In Silk Studio, one POP simulation feeds up to six streams into a shared Sparse Pyro solver. I used VEX to vary each stream’s position, width and timing. Auto balance adjusts density when I mute a stream. Three streams gave me the clearest silhouette. The video compares three presets, shows the new controls and ends with two seconds of Karma animation. I directed the visual development and used Codex to help implement and test the tool.

@@ -54,8 +54,20 @@ POP particles supply density, temperature and velocity to Sparse Pyro. The solve
 
 For the six-tab interface, download [SilkHybrid_Panels.hip](05_POP_Pyro/SilkHybrid_Panels.hip) separately and open `/obj/SMOKE/Silk`. Set **Pyro mix** to **0** for POP alone or **0.76** for the hybrid. Use **Motion → Reset POP + Pyro** after edits and play from frame 1.
 
+## 06 · Silk Studio — Directing multiple smoke streams
+
+| One · Whisper | Three · Silk | Six · Fan |
+| --- | --- | --- |
+| ![One stream](06_Silk_Studio/docs/gallery/single.png) | ![Three streams](06_Silk_Studio/docs/gallery/trio.png) | ![Six streams](06_Silk_Studio/docs/gallery/fan.png) |
+
+One POP simulation feeds up to six streams into a shared Sparse Pyro solver. Adjust each stream’s position, width, intensity and timing. Auto balance scales density as streams enter or leave the shot.
+
+[17-second walkthrough](06_Silk_Studio/06_Silk_Studio.mp4) · [Clean animation](06_Silk_Studio/06_Trio_Clean.mp4) · [Source ZIP](06_Silk_Studio/06_Silk_Studio_Source.zip) · [Browse code](06_Silk_Studio/source) · [Silk Studio HDA](06_Silk_Studio/hda/SilkStudio.hda) · [Eight-panel guide](06_Silk_Studio/docs)
+
+Open **SilkStudio.hip** and select `/obj/SMOKE/Silk`. Choose **Three / Silk** under **Sources**. In **Per stream**, solo the second stream and change its width. Disable solo, then use **Motion → Reset POP + Pyro** and play from frame 1.
+
 ## Setup
 
-Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stages 03 through 05 use Karma. Rebuild in a fresh copy to protect scene edits.
+Extract the stage ZIP to a writable directory. The scenes were tested with Houdini 22.0.368 on Windows. Each stage includes a README.txt with rebuild instructions. Stages 01 and 02 use an external projection pass. Stages 03 through 06 use Karma. Rebuild in a fresh copy to protect scene edits.
 
 The student directed visual development. Codex assisted with implementation and testing.

@@ -1,0 +1,19 @@
+// Keep the first active branch on the POP point. Copy only extra streams.
+int enabled[]=$on;
+float weights[]=$power;
+int n=clamp(chi("../count"),1,6);
+int edit=clamp(chi("../edit"),1,n);
+int solo=chi("../isolate");
+int slots[];
+for(int j=0;j<n;j++){
+ if(enabled[j] && weights[j]>0 && (!solo || edit==j+1)) append(slots,j+1);
+}
+int active=len(slots);
+if(!active){removepoint(0,@ptnum);return;}
+i@stream=slots[0];
+i@activecount=active;
+for(int j=1;j<active;j++){
+ int pt=addpoint(0,int(@ptnum));
+ setpointattrib(0,"stream",pt,slots[j]);
+ setpointattrib(0,"activecount",pt,active);
+}

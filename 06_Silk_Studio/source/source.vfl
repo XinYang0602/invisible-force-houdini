@@ -1,0 +1,10 @@
+// Deposit a narrow region of moving, warm air along the POP strands.
+float h=clamp(@P.y/2.84,0.,1.);
+float throat=smooth(.62,.98,h);
+float speed=chf("../lift");
+vector drift=curlnoise(@P*3.3-set(0,@Time*.67,0));
+v@v=set(-@P.x*.94*throat,speed*(.67+.72*throat),-@P.z*.94*throat)+.054*drift;
+float r=max(.024,1.72*chf("../grid"));
+f@density=clamp(f@density*.066*pow(@pscale/r,3.),0.,.4);
+f@temperature=clamp(f@density*5.,0.,.35);
+f@pscale=r;

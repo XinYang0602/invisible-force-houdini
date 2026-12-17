@@ -1,0 +1,14 @@
+// Separate populations in sheet coordinates. 0 hero, 1-2 echoes,
+// 3-10 filaments, 11 diffuse wake.
+for(int layer=0;layer<12;layer++){
+ int cols=layer==0?76:layer<3?36:layer==11?24:4;
+ int rows=layer==0?896:672;
+ for(int k=0;k<cols;k++){
+  float phase=rand(set(k,layer,1));
+  for(int j=0;j<rows;j++){
+   int pt=addpoint(0,set((k+.5)/cols*2-1,(j+phase)/rows,layer));
+   setpointattrib(0,"life",pt,1e5);
+   setpointattrib(0,"v",pt,{0,0,0});
+  }
+ }
+}
